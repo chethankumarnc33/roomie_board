@@ -4,7 +4,7 @@ A shared household dashboard for managing chores, grocery shopping, and fridge i
 
 ## Requirements
 
-- Node.js 20 or newer
+- Node.js 20.19+ or 22.12+
 - MongoDB
 
 ## Setup
